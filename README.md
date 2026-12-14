@@ -24,7 +24,6 @@ Com o git instalado, abra um terminal e use o seguinte comando:
 
 ````
 git clone https://github.com/LuksFGS/Aprendendo_Go
-
 `````
 Para executar você deve abrir um terminal na pasta onde está o script e executar da seguinte maneira:
 ````
