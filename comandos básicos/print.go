@@ -11,7 +11,7 @@ func main() {
 	fmt.Println("Hello, World!")
 	// Não se esqueça, para rodar o código, você deve abrir um terminal e utilizar o comando "go run NOME_DO_ARQUIVO.go"
 
-	//	Também podemos fazer o print junto com funções
+	//	Também podemos fazer o print junto com variáveis
 	var numeros int = 20
 	fmt.Println(numeros)
 
